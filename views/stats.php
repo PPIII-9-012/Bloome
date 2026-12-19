@@ -28,8 +28,8 @@ $icons = [
 <section class="form-card stats-group stats-group-full" aria-labelledby="stats-<?= e(strtolower($title)) ?>">
     <h2 id="stats-<?= e(strtolower($title)) ?>"><?= e($title) ?></h2>
     <div class="stats-report-list">
-    <?php foreach ($links as [$page, $view, $label, $description, $icon]): ?>
-        <a class="stats-report-card" href="<?= e(url($page, ['v' => $view])) ?>">
+    <?php foreach ($links as [$reportPage, $view, $label, $description, $icon]): ?>
+        <a class="stats-link" href="<?= e(url($reportPage, ['v' => $view])) ?>">
             <span class="stats-report-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><?= $icons[$icon] ?></svg></span>
             <span class="stats-report-info"><strong><?= e($label) ?></strong><span><?= e($description) ?></span></span>
         </a>

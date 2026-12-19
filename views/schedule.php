@@ -2,5 +2,5 @@
 <div class="form-card schedule-card"><form action="<?= e(url('schedule')) ?>" method="post">
 <?= csrfField() ?>
 <?php $schedulePrefix='days'; $scheduleFlag='is_open'; $scheduleEditable=true; require ROOT.'/views/schedule-fields.php'; ?>
-<div class="form-actions"><button class="button-orange" type="submit">GUARDAR</button></div>
+<div class="form-actions"><button class="button-orange" type="submit">Guardar</button></div>
 </form></div>

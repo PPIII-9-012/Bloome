@@ -14,6 +14,6 @@
 <form method="post" action="<?= e(url('sale-void',['id'=>$sale['id']])) ?>">
 <?= csrfField() ?>
 <div class="field"><label for="reason">Motivo de la anulación *</label><textarea id="reason" name="reason" rows="3" minlength="5" maxlength="255" required><?= e($reason) ?></textarea><small class="muted">Entre 5 y 255 caracteres. Queda registrado.</small></div>
-<div class="form-actions"><a class="button-secondary" href="<?= e($backUrl) ?>">Cancelar</a><button class="button-orange" type="submit">ANULAR VENTA</button></div>
+<div class="form-actions"><a class="button-secondary" href="<?= e($backUrl) ?>">Cancelar</a><button class="button-orange" type="submit">Anular venta</button></div>
 </form>
 </div>

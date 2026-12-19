@@ -73,7 +73,7 @@
         <div class="form-actions">
             <a class="button-secondary" href="<?= e($clientBackUrl ?? url('clients')) ?>">Cancelar</a>
             <button class="button-orange" type="submit">
-                <span><?= $page === 'client-new' ? 'GUARDAR CLIENTE' : 'GUARDAR CAMBIOS' ?></span>
+                <span><?= $page === 'client-new' ? 'Guardar cliente' : 'Guardar cambios' ?></span>
                 <span aria-hidden="true">✓</span>
             </button>
         </div>

@@ -3,3 +3,10 @@
 /storage/
 /vendor/
 *.log
+
+# Archivos locales que no van al repositorio
+hosting-backup/
+codigo-comentado/
+*.zip
+bloome-*.html
+/*.png

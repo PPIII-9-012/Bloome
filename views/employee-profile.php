@@ -6,7 +6,7 @@
 <div class="form-card"><h2>Vacaciones y ausencias</h2>
 <?php if(canManageEmployees($user)): ?>
 <details class="schedule-add"><summary>＋ Añadir ausencia</summary><form method="post" action="<?= e(url('employee-vacation-new')) ?>"><?= csrfField() ?><input type="hidden" name="user_id" value="<?= e($id) ?>">
-<label class="field">Descripción<input name="description" maxlength="190" required></label><div class="schedule-times"><label>Fecha inicio<input type="date" name="starts_at" required></label><label>Fecha fin<input type="date" name="ends_at" required></label></div><div class="form-actions"><button class="button-orange">GUARDAR</button></div></form></details>
+<label class="field">Descripción<input name="description" maxlength="190" required></label><div class="schedule-times"><label>Fecha inicio<input type="date" name="starts_at" required></label><label>Fecha fin<input type="date" name="ends_at" required></label></div><div class="form-actions"><button class="button-orange">Guardar</button></div></form></details>
 <?php endif; ?>
 <?php if(!$vacations): ?><p>No hay períodos de vacaciones registrados.</p><?php else: ?>
 <div class="employee-table-wrap"><table class="figma-table"><thead><tr><th>Descripción</th><th>Inicio</th><th>Fin</th><?php if(canManageEmployees($user)): ?><th>Acciones</th><?php endif; ?></tr></thead><tbody>
@@ -16,5 +16,5 @@
 <?php $scheduleEditable=canManageEmployees($user); ?>
 <?php if($scheduleEditable): ?><form action="<?= e(url('employee-schedule-save')) ?>" method="post"><?= csrfField() ?><input type="hidden" name="user_id" value="<?= e($id) ?>"><?php else: ?><p>Consultá con administración para modificar tu disponibilidad.</p><?php endif; ?>
 <?php $schedulePrefix='schedule'; $scheduleFlag='is_working'; require ROOT.'/views/schedule-fields.php'; ?>
-<?php if($scheduleEditable): ?><div class="form-actions"><button class="button-orange">GUARDAR</button></div></form><?php endif; ?>
+<?php if($scheduleEditable): ?><div class="form-actions"><button class="button-orange">Guardar</button></div></form><?php endif; ?>
 </div></div></div>

@@ -27,5 +27,5 @@
 <?= $diff===0?'<strong>sin diferencias</strong>.':'diferencia <strong>'.e(moneyFormat($diff)).'</strong> ('.($diff<0?'falta efectivo':'sobra efectivo').'). Explicala en la observación.' ?></p></div>
 <?php endif; ?>
 <div class="field"><label for="note">Observación<?= $diff?' *':'' ?></label><textarea id="note" name="note" rows="3" maxlength="255"><?= e($form['note']) ?></textarea><small class="muted">Obligatoria si hay diferencia.</small></div>
-<div class="form-actions"><a class="button-secondary" href="<?= e(url('caja')) ?>">Cancelar</a><button class="button-secondary" type="submit" name="intent" value="preview">Ver diferencia</button><button class="button-orange" type="submit" name="intent" value="close">CERRAR CAJA</button></div>
+<div class="form-actions"><a class="button-secondary" href="<?= e(url('caja')) ?>">Cancelar</a><button class="button-secondary" type="submit" name="intent" value="preview">Ver diferencia</button><button class="button-orange" type="submit" name="intent" value="close">Cerrar caja</button></div>
 </form>

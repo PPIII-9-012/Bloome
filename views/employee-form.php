@@ -17,6 +17,6 @@
 <?php if ($new): ?><div class="field"><label for="password">Contraseña inicial *</label><input id="password" name="password" type="password" autocomplete="new-password" minlength="12" maxlength="72" required><small>Entre 12 y 72 bytes. Entregala al empleado por un canal privado.</small></div><?php endif; ?>
 <?php endif; ?>
 </div>
-<div class="form-actions"><a class="button-secondary" href="<?= e(url($self ? 'profile' : 'employees')) ?>">Cancelar</a><button class="button-orange" type="submit">GUARDAR CAMBIOS</button></div>
+<div class="form-actions"><a class="button-secondary" href="<?= e(url($self ? 'profile' : 'employees')) ?>">Cancelar</a><button class="button-orange" type="submit">Guardar cambios</button></div>
 </form>
 </div>

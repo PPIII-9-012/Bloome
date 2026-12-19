@@ -523,3 +523,15 @@ WHERE code IN ('clients.view', 'clients.create', 'clients.edit');
 -- Los profesionales pueden consultar clientes, sin modificarlos.
 INSERT IGNORE INTO role_permissions (role, permission_code)
 VALUES ('professional', 'clients.view');
+
+-- Recordatorios de turnos enviados por correo: una fila por envío, así no se manda dos veces.
+CREATE TABLE IF NOT EXISTS appointment_reminders (
+    id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    appointment_id BIGINT UNSIGNED NOT NULL,
+    channel ENUM('email') NOT NULL DEFAULT 'email',
+    recipient VARCHAR(190) NOT NULL,
+    sent_by BIGINT UNSIGNED NULL,
+    sent_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    INDEX reminders_appointment (appointment_id, sent_at),
+    CONSTRAINT reminders_appointment FOREIGN KEY (appointment_id) REFERENCES appointments(id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
